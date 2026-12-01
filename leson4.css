@@ -1,0 +1,32 @@
+section {
+    background-color: #E8FFE8;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 150px 1fr 1fr;
+    grid-template-rows: 150px 200px 200px 150px;
+    gap: 20px;
+}
+.div1 {
+    background-color: #20F52A;
+    border: 2px solid black;
+    grid-column: span 3;
+}
+.div2 {
+    background-color: #20F52A;
+    border: 2px solid black;
+    grid-row: span 2;
+}
+.div3 {
+    background-color: #20F52A;
+    border: 2px solid black;
+    grid-column: span 2;
+}
+.div4, .div5 {
+    background-color: #20F52A;
+    border: 2px solid black;
+}
+.div6 {
+    background-color: #20F52A;
+    border: 2px solid black;
+    grid-column: span 3;
+}

@@ -12,6 +12,7 @@ section{
     align-items: center;
     font-size: 30px;
     background-color:green;
+    border-radius: 10px;
 }
 .div1{
     grid-column: 4 span;

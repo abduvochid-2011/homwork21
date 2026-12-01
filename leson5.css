@@ -1,0 +1,30 @@
+section {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 10px;
+}
+section div {
+    background-color: #FFD600;
+    height: 80px;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+}
+.div1 {
+    grid-column: span 12;
+}
+.div2 {
+    grid-column: span 6;
+}
+.div3 {
+    grid-column: span 4;
+}
+.div4 {
+    grid-column: span 3;
+}
+.div5 {
+    grid-column: span 2;
+}
+.div6 {
+    grid-column: span 1;
+}
